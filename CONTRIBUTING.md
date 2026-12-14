@@ -537,6 +537,13 @@ Migrations are tested as part of `bun test` (tier 1, free). The test suite
 verifies that all migration scripts in `gstack-upgrade/migrations/` are
 executable and parse without syntax errors.
 
+### Pre-PR checklist
+
+Before running `/ship`, verify:
+- `bin/dev-setup` points to your active working tree (`ls -la .claude/skills`)
+- `bun test` passes cleanly (including migration and skill validation checks)
+- Any edits to `SKILL.md.tmpl` are regenerated cleanly via the build scripts
+
 ## Shipping your changes
 
 When you're happy with your skill edits:
